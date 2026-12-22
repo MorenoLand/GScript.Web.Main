@@ -1121,11 +1121,11 @@ function GSDoc() {
     React.createElement('meta', { property: 'og:type', content: 'website' }),
     React.createElement('meta', { property: 'og:url', content: 'https://docs.gscript.dev', id: 'og-url' }),
     React.createElement('meta', { property: 'og:site_name', content: 'GScript Docs' }),
-    React.createElement('meta', { property: 'og:image', content: 'https://docs.gscript.dev/graal_icon.png' }),
+    React.createElement('meta', { property: 'og:image', content: 'https://gscript.dev/gfx/gscript_icon_512.png' }),
     React.createElement('meta', { name: 'twitter:card', content: 'summary_large_image' }),
     React.createElement('meta', { name: 'twitter:title', content: 'GScript API Documentation', id: 'twitter-title' }),
     React.createElement('meta', { name: 'twitter:description', content: 'Complete API documentation for GScript', id: 'twitter-description' }),
-    React.createElement('meta', { name: 'twitter:image', content: 'https://docs.gscript.dev/graal_icon.png' }),
+    React.createElement('meta', { name: 'twitter:image', content: 'https://gscript.dev/gfx/gscript_icon_512.png' }),
     React.createElement('div', { className: 'docs-shell' + (sidebarOpen ? ' sidebar-open' : ' sidebar-collapsed') },
       !sidebarOpen && React.createElement('button', { id: 'sidebar-open-toggle', type: 'button', onClick: function() { setSidebarOpen(true); }, 'aria-label': 'Open docs menu' },
         React.createElement('span', null, '\u276F')
